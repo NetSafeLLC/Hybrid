@@ -1,0 +1,121 @@
+# HybridCore | Made by NetSafe LLC
+# discord.netsafe.club
+
+MODULES:
+  FRIENDS: true
+  PARTIES: true
+  MOTD: true
+  MAINTENANCE: true
+  HUB_COMMAND: true
+  SEND_COMMAND: true
+  MSG_COMMAND: true
+  SERVER_MANAGER: true
+  SECURITY: true
+  ANNOUNCEMENTS: true
+  CAPTCHA: true
+  MODERATION: true
+  COMMAND_LOGGER: true
+
+REDIS:
+  HOST: 'localhost'
+  PORT: 6379
+  PASSWORD: ''
+  CHANNEL: 'hybrid'
+
+SECURITY:
+  KICK_MESSAGE: "&cPor favor, conéctate a través de la IP correcta: &bplay.netsafe.club"
+
+DATABASE:
+  TYPE: 'SQLite' # MySQL, MariaDB or SQLite
+  FILE: 'database.db' # Only for SQLite
+  HOST: 'localhost'
+  PORT: 3306
+  USERNAME: 'root'
+  PASSWORD: ''
+  DATABASE: 'hybrid'
+
+MAINTENANCE:
+  ENABLED: false
+  MESSAGE:
+    - '&cEl servidor está en mantenimiento.'
+    - '&cPor favor, vuelve más tarde.'
+  WHITELISTED_PLAYERS: []
+  PROTOCOL_MESSAGE: '&cMantenimiento'
+
+MOTD:
+  ENABLED: true
+  LINE1: '&aNetSafe Network'
+  LINE2: '&bProximamente...'
+
+COMMANDS:
+  HUB_SERVER: 'lobby'
+
+ANNOUNCEMENTS:
+  ENABLED: true
+  INTERVAL_SECONDS: 300
+  LOG_TO_CONSOLE: false
+  PREFIX: '&b&lHybrid &8» &7'
+
+CAPTCHA:
+  # Paper Map Mode only works using HybridSpigot plugin.
+  MODE: 'GUI' # GUI, TITLE, PAPER
+  TRIGGER: 'FIRST_JOIN' # ALWAYS, FIRST_JOIN, PERMISSION
+  TIMEOUT_SECONDS: 60
+  CODE_LENGTH: 5
+  FAILURE_ACTION: 'KICK' # KICK, BUNGEE_COMMAND, SPIGOT_COMMAND
+  FAILURE_COMMAND: 'ban %player% Captcha fallido'
+  TIMEOUT_ACTION: 'KICK' # KICK, BUNGEE_COMMAND, SPIGOT_COMMAND
+  TIMEOUT_COMMAND: 'tempban %player% 1h Timeout en captcha'
+  LOG_RESULTS: true
+
+HELPOP:
+  ENABLED: true
+  PERMISSION_CHECK: 'BUNGEE' # BUNGEE, SPIGOT
+  COOLDOWN_SECONDS: 60
+  LOG_MESSAGES: true
+  NOTIFY_STAFF: true
+  STAFF_PERMISSION: 'hybrid.helpop.staff'
+
+REPORT:
+  ENABLED: true
+  PERMISSION_CHECK: 'BUNGEE' # BUNGEE, SPIGOT
+  COOLDOWN_SECONDS: 30
+  LOG_REPORTS: true
+  NOTIFY_STAFF: true
+  STAFF_PERMISSION: 'hybrid.report.staff'
+  ANTI_SPAM: true
+  MAX_REPORTS_PER_HOUR: 15
+
+COMMAND_LOGGER:
+  ENABLED: true
+  LOG_TO_CONSOLE: true
+  LOG_TO_FILE: true
+  FILE_NAME: 'commands.log'
+  LOG_PLAYER_COMMANDS: true
+  LOG_CONSOLE_COMMANDS: true
+  EXCLUDE_COMMANDS:
+    - 'login'
+    - 'register'
+    - 'changepassword'
+  FILTER_ARGUMENTS: true
+  FILTERED_ARGS:
+    - 'password'
+    - 'pass'
+    - 'pwd'
+  INCLUDE_SERVER_INFO: true
+  DATE_FORMAT: 'yyyy-MM-dd HH:mm:ss'
+
+PERMISSIONS:
+  MAINTENANCE: 'hybrid.command.maintenance'
+  MOTD_RELOAD: 'hybrid.command.motd.reload'
+  SEND: 'hybrid.command.send'
+  ANNOUNCEMENT: 'hybrid.command.announcement'
+  CAPTCHA: 'hybrid.command.captcha'
+  CAPTCHA_BYPASS: 'hybrid.captcha.bypass'
+  CAPTCHA_REQUIRED: 'hybrid.captcha.required'
+  HELPOP: 'hybrid.command.helpop'
+  HELPOP_STAFF: 'hybrid.helpop.staff'
+  REPORT: 'hybrid.command.report'
+  REPORT_STAFF: 'hybrid.report.staff'
+  COMMAND_LOGGER: 'hybrid.command.commandlogger'
+  COMMAND_LOGGER_BYPASS: 'hybrid.commandlogger.bypass'

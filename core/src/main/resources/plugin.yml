@@ -1,0 +1,4 @@
+name: HybridCore
+version: 1.0.0
+author: NetSafeLLC
+main: club.netsafe.hybrid.core.HybridCore

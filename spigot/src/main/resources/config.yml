@@ -1,0 +1,24 @@
+# HybridSpigot | Made by NetSafe LLC
+# discord.netsafe.club
+
+REDIS:
+  HOST: 'localhost'
+  PORT: 6379
+  PASSWORD: ''
+  CHANNEL: 'hybrid'
+
+COMMAND_LOGGER:
+  ENABLED: true
+
+# Security Config
+SECURITY:
+  ENABLED: true
+  KICK_MESSAGE: "&cPor favor, conéctate a través de la IP correcta: &bplay.netsafe.club"
+
+# ServerManager Config
+SERVER_MANAGER:
+  ENABLED: true
+# This must match the name configured on your BungeeCord servers.
+# Este debe coincidir con el nombre configurado en tus servidores de BungeeCord.
+SERVER_NAME: 'Lobby-1'
+UPDATE_SECONDS: 5 # In seconds.

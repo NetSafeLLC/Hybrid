@@ -1,0 +1,5 @@
+name: HybridSpigot
+version: 1.0.0
+main: club.netsafe.hybrid.spigot.HybridSpigot
+api-version: 1.13
+author: NetSafeLLC
